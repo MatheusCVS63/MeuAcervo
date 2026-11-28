@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Dá acesso ao aplicativo da câmera para gravar a foto
+    na pasta privada do MeuAcervo (como no exemplo HelloCamera).
+
+    files-path: pasta "capas" dentro da memória interna do app
+-->
+<paths>
+    <files-path
+        name="capas"
+        path="capas/" />
+</paths>
